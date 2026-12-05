@@ -15,6 +15,8 @@ Building scalable applications and practical software solutions.
 
 </div>
 
+<a href="https://www.producthunt.com/products/desknotes?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-desknotes" target="_blank" rel="noopener noreferrer"><img alt="DeskNotes - Floating sticky notes, checklists &amp; reminders for Win/Linux | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1343295&amp;theme=light&amp;t=1796468033922"></a>
+
 ---
 
 ### About Me
